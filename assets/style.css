@@ -45,3 +45,5 @@ html[data-theme=dark] header{background:#0b0b0cee}
 #lb-close{position:absolute;top:10px;right:10px;font-size:2.4rem}
 #gallery img{cursor:zoom-in}
 @media(max-width:700px){#lightbox button{min-width:56px;min-height:56px;font-size:2.6rem;padding:0 6px}#lb-close{top:6px;right:6px;min-width:56px;min-height:56px}.btn,.filter,.preferences a,.preferences button{min-height:44px;display:inline-flex;align-items:center}}
+.hero-visual img,.cover img,.card img{border-radius:0!important;box-shadow:none!important;border:1px solid var(--line)}
+.hero-visual,.cover,.card{box-shadow:none!important}
