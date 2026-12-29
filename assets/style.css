@@ -55,3 +55,5 @@ html[data-theme=light] .dark-feature .eyebrow{color:#a85c14!important}
 .cover{display:block;aspect-ratio:1/1;overflow:hidden;border:1px solid var(--line)}
 .cover img{width:100%;height:100%;object-fit:cover;border:none}
 .iconbtn{border:1px solid var(--line)!important;border-radius:0!important;background:transparent!important;min-height:44px;padding:8px 14px}
+button,.btn,.iconbtn,.chip,.lang a,.themebtn,.menubtn{border-radius:0!important}
+.iconbtn{border:1px solid var(--line)!important}
