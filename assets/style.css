@@ -31,3 +31,11 @@ html[data-theme=dark] header{background:#0b0b0cee}
 .cover .play{background:var(--accent);color:#16120a;box-shadow:0 8px 22px rgba(0,0,0,.45)}
 .cover:hover img{transform:scale(1.06)}
 .grid{gap:18px}
+/* Open simple design */
+.tile,.card,.note,.empty{border:none;background:transparent;border-radius:0;padding-left:0;padding-right:0}
+.tile:hover{transform:none;border-color:transparent}
+.hero-visual img{border-radius:0}
+.feature,.dark-feature{border:none;border-radius:0;background:transparent}
+.search{border:none;border-bottom:1px solid var(--line);border-radius:0;background:transparent}
+.filter{border:none;border-radius:0;padding-left:0}
+.btn{border-radius:0}
