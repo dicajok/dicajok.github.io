@@ -57,3 +57,5 @@ html[data-theme=light] .dark-feature .eyebrow{color:#a85c14!important}
 .iconbtn{border:1px solid var(--line)!important;border-radius:0!important;background:transparent!important;min-height:44px;padding:8px 14px}
 button,.btn,.iconbtn,.chip,.lang a,.themebtn,.menubtn{border-radius:0!important}
 .iconbtn{border:1px solid var(--line)!important}
+.actions .btn,.actions .iconbtn,.actions button{height:44px;min-height:44px;padding:0 14px;display:inline-flex;align-items:center;box-sizing:border-box}
+.lang a,.themebtn,.menubtn{height:44px;min-height:44px;padding:0 14px;display:inline-flex;align-items:center;border-radius:0!important;box-sizing:border-box}
