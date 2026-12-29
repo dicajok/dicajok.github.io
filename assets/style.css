@@ -47,3 +47,6 @@ html[data-theme=dark] header{background:#0b0b0cee}
 @media(max-width:700px){#lightbox button{min-width:56px;min-height:56px;font-size:2.6rem;padding:0 6px}#lb-close{top:6px;right:6px;min-width:56px;min-height:56px}.btn,.filter,.preferences a,.preferences button{min-height:44px;display:inline-flex;align-items:center}}
 .hero-visual img,.cover img,.card img{border-radius:0!important;box-shadow:none!important;border:1px solid var(--line)}
 .hero-visual,.cover,.card{box-shadow:none!important}
+html[data-theme=light] .feature,html[data-theme=light] .dark-feature{background:#fff!important;color:#211e19!important;border:1px solid var(--line)!important}
+html[data-theme=light] .feature p,html[data-theme=light] .dark-feature p{color:#68645c!important}
+html[data-theme=light] .dark-feature .eyebrow{color:#a85c14!important}
