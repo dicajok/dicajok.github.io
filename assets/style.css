@@ -52,3 +52,5 @@ html[data-theme=light] .feature p,html[data-theme=light] .dark-feature p{color:#
 html[data-theme=light] .dark-feature .eyebrow{color:#a85c14!important}
 .tile{border-top:1px solid var(--line)!important;padding-top:28px}
 .section{border-top:1px solid var(--line)}
+.cover{display:block;aspect-ratio:1/1;overflow:hidden;border:1px solid var(--line)}
+.cover img{width:100%;height:100%;object-fit:cover;border:none}
