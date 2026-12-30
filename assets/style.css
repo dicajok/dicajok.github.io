@@ -68,3 +68,7 @@ html[data-theme=dark] .feature p,html[data-theme=dark] .dark-feature p{color:#b8
 .eyebrow,.logo em{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent!important}
 .section,.tile{border-top:1px solid transparent!important;border-image:var(--grad) 1}
 .cover,.iconbtn,.preferences a,#theme,.menu-toggle{border:1px solid transparent!important;background:linear-gradient(var(--bg,#fff),var(--bg,#fff)) padding-box,var(--grad) border-box!important}
+.section,.tile{border-top:1px solid #fff!important;border-image:none!important}
+html[data-theme=light] .section,html[data-theme=light] .tile{border-top:1px solid #e8e2d8!important}
+.cover,.iconbtn,.preferences a,#theme,.menu-toggle{border:1px solid #fff!important;background:transparent!important}
+html[data-theme=light] .cover,html[data-theme=light] .iconbtn,html[data-theme=light] .preferences a,html[data-theme=light] #theme,html[data-theme=light] .menu-toggle{border:1px solid #e8e2d8!important}
