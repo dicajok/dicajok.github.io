@@ -80,3 +80,4 @@ html[data-theme=light] .cover,html[data-theme=light] .iconbtn,html[data-theme=li
 .logo{overflow:visible!important}
 #navlinks.open a{color:#211e19!important}
 .logo img{border-radius:0!important}
+.tile b{font-weight:100!important;font-size:38px}
