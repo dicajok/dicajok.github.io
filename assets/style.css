@@ -130,3 +130,5 @@ footer p{font-size:12px;font-weight:300;margin:4px 0}
 .tile span,.tile b,.eyebrow{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent}
 .preferences a[aria-current="true"]{background:linear-gradient(#fff,#fff) padding-box,var(--grad) border-box!important}
 .preferences a[aria-current="true"]{color:transparent!important;background-image:var(--grad),linear-gradient(#fff,#fff);-webkit-background-clip:text,padding-box;background-clip:text,padding-box}
+.hero .eyebrow{font-size:15px}
+.tile span,.tile b,.eyebrow{font-weight:800}
