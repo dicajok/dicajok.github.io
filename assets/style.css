@@ -63,3 +63,8 @@ button,.btn,.iconbtn,.chip,.lang a,.themebtn,.menubtn{border-radius:0!important}
 html[data-theme=dark] .feature,html[data-theme=dark] .dark-feature{background:transparent!important;color:#f5efe4!important;border:1px solid #333!important}
 html[data-theme=dark] .feature h2,html[data-theme=dark] .dark-feature h2{color:#f5efe4!important}
 html[data-theme=dark] .feature p,html[data-theme=dark] .dark-feature p{color:#b8b0a2!important}
+:root{--grad:linear-gradient(180deg,#ffaa50,#ea5596)}
+.btn:not(.secondary),.play{background:var(--grad)!important;color:#fff!important;border:none!important}
+.eyebrow,.logo em{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+.section,.tile{border-top:1px solid transparent!important;border-image:var(--grad) 1}
+.cover,.iconbtn,.preferences a,#theme,.menu-toggle{border:1px solid transparent!important;background:linear-gradient(var(--bg,#fff),var(--bg,#fff)) padding-box,var(--grad) border-box!important}
