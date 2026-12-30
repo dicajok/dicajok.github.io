@@ -126,3 +126,4 @@ footer .logo img{filter:grayscale(1) brightness(.6) opacity(1)}
 .preferences a[aria-current="true"]{font-weight:800}
 footer{line-height:1.2}
 footer p{font-size:12px;font-weight:300;margin:4px 0}
+.section,.pagehead,.toolsbar{border:none!important}
