@@ -145,3 +145,5 @@ header{border-bottom:none!important}main{border-top:none!important}.section{bord
 .player{border-radius:16px;overflow:hidden}
 
 .media-label{display:none!important}.cover{border:1px solid #e5e5e5;overflow:hidden}.cover img{border:none!important}
+
+.card{border:none!important;box-shadow:none!important}.cover{border:1px solid #e3e0d8!important}.player{border-radius:16px;overflow:hidden}
