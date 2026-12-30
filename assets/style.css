@@ -117,3 +117,5 @@ footer .logo img{filter:grayscale(1) opacity(.55)}
 .preferences a[aria-current="true"]{border:1px solid #ea5596!important;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent}
 .preferences a[aria-current="true"]{background:#fff!important;color:#ea5596!important;-webkit-text-fill-color:#ea5596;border:1px solid #ea5596!important}
 .section{border-top:none!important}
+.player{height:96px}
+.player iframe{margin-top:-64px;height:160px!important}
