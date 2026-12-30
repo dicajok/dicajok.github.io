@@ -97,3 +97,4 @@ a[href*="github.com"]{color:#181717!important}
 h1,h2,h3{background:none!important;color:#111!important;-webkit-text-fill-color:#111}
 h1 span,h2 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent}
 footer .logo{color:#777!important}
+.card{background:linear-gradient(to bottom,#fff 55%,#e6f2ee)!important}
