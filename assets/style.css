@@ -84,3 +84,4 @@ html[data-theme=light] .cover,html[data-theme=light] .iconbtn,html[data-theme=li
 .tile b{left:0;right:auto}
 .filter{border:1px solid #e8e2d8!important;background:#fff!important;color:#211e19!important;border-radius:0!important;height:44px;padding:0 16px}
 .filter.active,.filter[aria-pressed=true]{background:var(--grad)!important;color:#fff!important;border:none!important}
+.cover,.tile,.card{background:linear-gradient(to bottom,#fff 55%,rgba(255,170,80,.10),rgba(234,85,150,.12))!important}
