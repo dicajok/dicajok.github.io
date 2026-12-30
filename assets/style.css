@@ -76,3 +76,5 @@ html[data-theme=light] .cover,html[data-theme=light] .iconbtn,html[data-theme=li
 .tile b{position:absolute;right:0;bottom:18px;font-size:34px;font-weight:200;line-height:1}
 .menu-toggle{width:44px;height:44px;padding:0!important;display:inline-flex;align-items:center;justify-content:center;font-weight:700}
 #navlinks.open{display:flex!important;flex-direction:column;position:absolute;top:72px;right:16px;background:#fff;border:1px solid #e8e2d8;padding:16px;z-index:50}
+.logo img{object-fit:contain!important;overflow:visible!important;margin-left:2px}
+.logo{overflow:visible!important}
