@@ -113,3 +113,5 @@ footer .logo img{filter:grayscale(1);opacity:.75}
 .eyebrow{color:#111!important}
 footer .logo,footer .logo em{color:#8a8a8a!important;-webkit-text-fill-color:#8a8a8a}
 footer .logo img{filter:grayscale(1) opacity(.55)}
+#navlinks a[aria-current="page"]{background:none!important;color:#111!important;-webkit-text-fill-color:#111}
+.preferences a[aria-current="true"]{border:1px solid #ea5596!important;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent}
