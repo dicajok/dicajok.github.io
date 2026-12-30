@@ -105,3 +105,4 @@ iframe[src*="suno.com/embed"]{background:#222;border-radius:0}
 .player iframe{margin-top:-52px;height:172px!important}
 .card{padding:0!important}
 .card .body{padding:18px}
+.section,.section-head{border:none!important}
