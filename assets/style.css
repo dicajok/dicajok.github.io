@@ -101,3 +101,7 @@ footer .logo{color:#777!important}
 header{background:rgba(255,255,255,.55)!important;backdrop-filter:blur(14px)}
 .player{background:#222!important}
 iframe[src*="suno.com/embed"]{background:#222;border-radius:0}
+.player{overflow:hidden;height:120px}
+.player iframe{margin-top:-52px;height:172px!important}
+.card{padding:0!important}
+.card .body{padding:18px}
