@@ -72,3 +72,5 @@ html[data-theme=dark] .feature p,html[data-theme=dark] .dark-feature p{color:#b8
 html[data-theme=light] .section,html[data-theme=light] .tile{border-top:1px solid #e8e2d8!important}
 .cover,.iconbtn,.preferences a,#theme,.menu-toggle{border:1px solid #fff!important;background:transparent!important}
 html[data-theme=light] .cover,html[data-theme=light] .iconbtn,html[data-theme=light] .preferences a,html[data-theme=light] #theme,html[data-theme=light] .menu-toggle{border:1px solid #e8e2d8!important}
+.tile{position:relative;padding-bottom:56px!important}
+.tile b{position:absolute;right:0;bottom:18px;font-size:34px;font-weight:200;line-height:1}
