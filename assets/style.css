@@ -78,3 +78,5 @@ html[data-theme=light] .cover,html[data-theme=light] .iconbtn,html[data-theme=li
 #navlinks.open{display:flex!important;flex-direction:column;position:absolute;top:72px;right:16px;background:#fff;border:1px solid #e8e2d8;padding:16px;z-index:50}
 .logo img{object-fit:contain!important;overflow:visible!important;margin-left:2px}
 .logo{overflow:visible!important}
+#navlinks.open a{color:#211e19!important}
+.logo img{border-radius:0!important}
