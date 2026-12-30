@@ -119,3 +119,5 @@ footer .logo img{filter:grayscale(1) opacity(.55)}
 .section{border-top:none!important}
 .player{height:96px}
 .player iframe{margin-top:-64px;height:160px!important}
+footer .logo,footer .logo em{color:#999!important;-webkit-text-fill-color:#999}
+footer .logo img{filter:grayscale(1) opacity(.4)}
