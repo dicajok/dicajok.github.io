@@ -87,3 +87,5 @@ html[data-theme=light] .cover,html[data-theme=light] .iconbtn,html[data-theme=li
 .cover,.tile,.card{background:linear-gradient(to bottom,#fff 55%,rgba(255,170,80,.10),rgba(234,85,150,.12))!important}
 .cover,.tile,.card{background:linear-gradient(to bottom,#fff 55%,#f4f4f4)!important}
 .tile{background:#fff!important}
+.section,.tile{border-top:none!important;border-bottom:none!important}
+hr{display:none!important}
