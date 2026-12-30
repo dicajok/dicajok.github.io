@@ -121,3 +121,4 @@ footer .logo img{filter:grayscale(1) opacity(.55)}
 .player iframe{margin-top:-64px;height:160px!important}
 footer .logo,footer .logo em{color:#999!important;-webkit-text-fill-color:#999}
 footer .logo img{filter:grayscale(1) opacity(.4)}
+.preferences a[aria-current="true"]{border:1px solid transparent!important;background:linear-gradient(#fff,#fff) padding-box,var(--grad) border-box!important;color:#ea5596!important;-webkit-text-fill-color:#ea5596}
