@@ -153,3 +153,5 @@ header{border-bottom:none!important}main{border-top:none!important}.section{bord
 .card-body{padding-bottom:6px!important}.grid{gap:18px!important}
 
 .pagehead,.section,main,header{border:none!important}hr{display:none!important}
+
+.player{background:linear-gradient(180deg,#2b3254,#121624)!important}
