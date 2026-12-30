@@ -60,3 +60,6 @@ button,.btn,.iconbtn,.chip,.lang a,.themebtn,.menubtn{border-radius:0!important}
 .actions .btn,.actions .iconbtn,.actions button{height:44px;min-height:44px;padding:0 14px;display:inline-flex;align-items:center;box-sizing:border-box}
 .lang a,.themebtn,.menubtn{height:44px;min-height:44px;padding:0 14px;display:inline-flex;align-items:center;border-radius:0!important;box-sizing:border-box}
 .preferences a,#theme,.menu-toggle{height:44px!important;min-height:44px!important;padding:0 14px!important;display:inline-flex!important;align-items:center!important;border-radius:0!important;box-sizing:border-box!important}
+html[data-theme=dark] .feature,html[data-theme=dark] .dark-feature{background:transparent!important;color:#f5efe4!important;border:1px solid #333!important}
+html[data-theme=dark] .feature h2,html[data-theme=dark] .dark-feature h2{color:#f5efe4!important}
+html[data-theme=dark] .feature p,html[data-theme=dark] .dark-feature p{color:#b8b0a2!important}
