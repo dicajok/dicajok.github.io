@@ -149,3 +149,5 @@ header{border-bottom:none!important}main{border-top:none!important}.section{bord
 .card{border:none!important;box-shadow:none!important}.cover{border:1px solid #e3e0d8!important}.player{border-radius:16px;overflow:hidden}
 
 .card,.card-body{border:none!important;background:#fff!important}.card:hover{transform:none!important;box-shadow:none!important}
+
+.card-body{padding-bottom:6px!important}.grid{gap:18px!important}
