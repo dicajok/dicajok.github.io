@@ -151,3 +151,5 @@ header{border-bottom:none!important}main{border-top:none!important}.section{bord
 .card,.card-body{border:none!important;background:#fff!important}.card:hover{transform:none!important;box-shadow:none!important}
 
 .card-body{padding-bottom:6px!important}.grid{gap:18px!important}
+
+.pagehead,.section,main,header{border:none!important}hr{display:none!important}
