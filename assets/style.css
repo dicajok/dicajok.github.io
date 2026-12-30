@@ -134,3 +134,5 @@ footer p{font-size:12px;font-weight:300;margin:4px 0}
 .tile span,.tile b,.eyebrow{font-weight:800}
 .preferences a[aria-current="true"]{color:#111!important;-webkit-text-fill-color:#111;font-weight:800;border:1px solid #111!important;background:#fff!important}
 .preferences a:hover{color:#666!important;-webkit-text-fill-color:#666}
+.card{border:1px solid #fff!important;background:#fff!important}
+.card .body{background:#fff!important}
