@@ -123,3 +123,4 @@ footer .logo,footer .logo em{color:#999!important;-webkit-text-fill-color:#999}
 footer .logo img{filter:grayscale(1) opacity(.4)}
 .preferences a[aria-current="true"]{border:1px solid transparent!important;background:linear-gradient(#fff,#fff) padding-box,var(--grad) border-box!important;color:#ea5596!important;-webkit-text-fill-color:#ea5596}
 footer .logo img{filter:grayscale(1) brightness(.6) opacity(1)}
+.preferences a[aria-current="true"]{font-weight:800}
