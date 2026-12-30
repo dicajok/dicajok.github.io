@@ -106,3 +106,5 @@ iframe[src*="suno.com/embed"]{background:#222;border-radius:0}
 .card{padding:0!important}
 .card .body{padding:18px}
 .section,.section-head{border:none!important}
+footer .logo,footer .logo em{color:#777!important;background:none!important;-webkit-text-fill-color:#777}
+footer .logo img{filter:grayscale(1);opacity:.75}
