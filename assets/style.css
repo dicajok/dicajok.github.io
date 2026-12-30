@@ -136,3 +136,5 @@ footer p{font-size:12px;font-weight:300;margin:4px 0}
 .preferences a:hover{color:#666!important;-webkit-text-fill-color:#666}
 .card{border:1px solid #fff!important;background:#fff!important}
 .card .body{background:#fff!important}
+.card{border:1px solid #e5e5e5!important;background:#fff!important;box-shadow:none!important}
+.card-body,.card .body{background:#fff!important}
