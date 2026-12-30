@@ -108,3 +108,6 @@ iframe[src*="suno.com/embed"]{background:#222;border-radius:0}
 .section,.section-head{border:none!important}
 footer .logo,footer .logo em{color:#777!important;background:none!important;-webkit-text-fill-color:#777}
 footer .logo img{filter:grayscale(1);opacity:.75}
+.logo,.logo em{color:#111!important;background:none!important;-webkit-text-fill-color:#111}
+#navlinks a{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent}
+.eyebrow{color:#111!important}
