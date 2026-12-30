@@ -91,3 +91,6 @@ html[data-theme=light] .cover,html[data-theme=light] .iconbtn,html[data-theme=li
 hr{display:none!important}
 [data-community] .row{border:1px solid #e8e2d8!important;border-radius:0!important}
 h1,h2,h3{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+a[href*="youtube.com"]{color:#FF0000!important}
+a[href*="suno.com"]{color:#000!important}
+a[href*="github.com"]{color:#181717!important}
