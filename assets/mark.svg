@@ -1,1 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2a65a"/><stop offset="1" stop-color="#e75480"/></linearGradient></defs><path fill="url(#g)" d="M70 360C55 300 85 235 120 200C125 140 155 75 195 70C230 66 245 115 256 140C268 112 285 66 320 70C360 75 390 140 395 205C420 230 435 285 425 340C412 415 340 455 245 455C150 455 85 430 70 360Z"/><rect x="360" y="235" width="120" height="115" rx="28" fill="url(#g)" stroke="#fff" stroke-width="14"/><circle cx="175" cy="320" r="34" fill="none" stroke="#fff" stroke-width="16"/><circle cx="290" cy="320" r="34" fill="none" stroke="#fff" stroke-width="16"/></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_레이어_1" data-name="레이어_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 512 512">
+  <!-- Generator: Adobe Illustrator 29.8.11, SVG Export Plug-In . SVG Version: 2.1.1 Build 11)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: none;
+      }
+
+      .st0, .st1 {
+        stroke: #fff;
+        stroke-width: 13px;
+      }
+
+      .st2 {
+        fill: url(#_무제_그라디언트_516);
+      }
+
+      .st1 {
+        fill: url(#_무제_그라디언트_2);
+      }
+    </style>
+    <linearGradient id="_무제_그라디언트_516" data-name="무제 그라디언트 516" x1="-40.39" y1="676.32" x2="-40.39" y2="675.62" gradientTransform="translate(14870.8 260672.87) scale(362.09 -385.24)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffaa50"/>
+      <stop offset="1" stop-color="#ea5596"/>
+    </linearGradient>
+    <linearGradient id="_무제_그라디언트_2" data-name="무제 그라디언트 2" x1="-40.62" y1="675.39" x2="-40.62" y2="674.52" gradientTransform="translate(5239 77912.33) scale(120 -115)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f2a65a"/>
+      <stop offset="1" stop-color="#e75480"/>
+    </linearGradient>
+  </defs>
+  <path class="st2" d="M113.78,327.76c-3.56-20.44-2.85-51.33,28.04-91.96,4.75-26.61,40.66-103.43,72-106.93,17.45-1.78,24.71,34.61,23.76,57.74,0,0,13.54-1.43,23.29,1.19,5.15-34.69,23.29-66.77,37.54-65.35,23.29,1.9,58.93,78.18,62.18,114.14,19.59,17.48,27.16,48.9,19.33,87.37-10.19,52.45-57.2,69.39-131.64,69.39s-122.74-16.63-134.49-65.58Z"/>
+  <rect class="st1" x="316.52" y="242.09" width="95.56" height="100.77" rx="28" ry="28"/>
+  <ellipse class="st0" cx="164.79" cy="291.53" rx="21.29" ry="28.01"/>
+  <ellipse class="st0" cx="246.95" cy="292.2" rx="21.29" ry="28.67"/>
+</svg>
