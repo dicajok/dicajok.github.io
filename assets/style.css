@@ -157,3 +157,5 @@ header{border-bottom:none!important}main{border-top:none!important}.section{bord
 .player{background:linear-gradient(180deg,#2b3254,#121624)!important}
 
 @media(max-width:760px){.nav a,.menu a,nav a{font-size:22px!important}}
+
+@media(max-width:760px){.preferences a{font-size:14px!important}}
