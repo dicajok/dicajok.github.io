@@ -94,3 +94,5 @@ h1,h2,h3{background:var(--grad);-webkit-background-clip:text;background-clip:tex
 a[href*="youtube.com"]{color:#FF0000!important}
 a[href*="suno.com"]{color:#000!important}
 a[href*="github.com"]{color:#181717!important}
+h1,h2,h3{background:none!important;color:#111!important;-webkit-text-fill-color:#111}
+h1 span,h2 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent}
