@@ -99,3 +99,5 @@ h1 span,h2 span{background:var(--grad);-webkit-background-clip:text;background-c
 footer .logo{color:#777!important}
 .card{background:linear-gradient(to bottom,#fff 55%,#e6f2ee)!important}
 header{background:rgba(255,255,255,.55)!important;backdrop-filter:blur(14px)}
+.player{background:#222!important}
+iframe[src*="suno.com/embed"]{background:#222;border-radius:0}
