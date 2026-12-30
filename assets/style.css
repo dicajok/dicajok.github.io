@@ -139,3 +139,5 @@ footer p{font-size:12px;font-weight:300;margin:4px 0}
 .card{border:1px solid #e5e5e5!important;background:#fff!important;box-shadow:none!important}
 .card-body,.card .body{background:#fff!important}
 main,section,footer{border-bottom:none!important}
+
+header{border-bottom:none!important}main{border-top:none!important}.section{border-top:none!important;padding-top:28px}
