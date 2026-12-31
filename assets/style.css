@@ -159,3 +159,10 @@ header{border-bottom:none!important}main{border-top:none!important}.section{bord
 @media(max-width:760px){.nav a,.menu a,nav a{font-size:22px!important}}
 
 @media(max-width:760px){.preferences a{font-size:14px!important}}
+
+/* 2026-12-31: image borders removed; thin line only for white-background images */
+.cover,.hero-visual img,.cover img,.card img{border:none!important;box-shadow:none!important}
+.cover.white-bg,.hero-visual img.white-bg{outline:1px solid #e5e5e5;outline-offset:-1px}
+/* 2026-12-31 Yoon: 모든 사진 테두리 제거, 전체 아웃라인만 가는 선 */
+img{border:none!important}
+.cover,.card,.hero-visual{outline:1px solid #e5e5e5;outline-offset:-1px}
