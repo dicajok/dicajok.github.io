@@ -166,3 +166,6 @@ header{border-bottom:none!important}main{border-top:none!important}.section{bord
 /* 2026-12-31 Yoon: 모든 사진 테두리 제거, 전체 아웃라인만 가는 선 */
 img{border:none!important}
 .cover,.card,.hero-visual{outline:1px solid #e5e5e5;outline-offset:-1px}
+/* 정정: 흰색 배경일 때만 라인 */
+.cover,.card,.hero-visual{outline:none}
+.cover.white-bg,.card.white-bg{outline:1px solid #e5e5e5;outline-offset:-1px}
