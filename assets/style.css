@@ -178,3 +178,6 @@ img{border:none!important}
 .card{border:none!important;outline:none!important}
 .cover,.cover img,img{border:none!important;outline:none!important}
 .cover.white-bg{outline:1px solid #b8b0a0!important;outline-offset:-1px}
+.card{border:1px solid #b8b0a0!important;outline:none!important}
+.cover,.cover img,.card img,img{border:none!important;outline:none!important;box-shadow:none!important}
+.cover.white-bg{outline:none!important}
