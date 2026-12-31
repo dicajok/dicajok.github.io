@@ -175,3 +175,6 @@ img{border:none!important}
 .card .body,.card-body{padding:18px!important}
 .cover,.cover img{border:none!important;outline:none!important}
 .cover.white-bg{outline:1px solid #b8b0a0!important;outline-offset:-1px}
+.card{border:none!important;outline:none!important}
+.cover,.cover img,img{border:none!important;outline:none!important}
+.cover.white-bg{outline:1px solid #b8b0a0!important;outline-offset:-1px}
