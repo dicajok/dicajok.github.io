@@ -181,3 +181,6 @@ img{border:none!important}
 .card{border:1px solid #b8b0a0!important;outline:none!important}
 .cover,.cover img,.card img,img{border:none!important;outline:none!important;box-shadow:none!important}
 .cover.white-bg{outline:none!important}
+.card{border:1px solid #b8b0a0!important;padding:0!important}
+.card .cover{margin:0!important;padding:0!important;border:0!important;outline:0!important;width:100%!important}
+.card .cover img{margin:0!important;padding:0!important;border:0!important;outline:0!important;width:100%!important;height:100%!important;display:block!important}
