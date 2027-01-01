@@ -306,3 +306,17 @@ footer nav a{color:#777!important}
 /* 재생 중 Suno 임베드 커버·제목 크롭: 오른쪽 컨트롤만 바 전체에 표시 */
 .grid[data-catalog="music"] .player{position:relative!important;height:132px!important;overflow:hidden!important}
 .grid[data-catalog="music"] .player iframe{width:calc(100% + 186px)!important;max-width:none!important;height:218px!important;margin:-86px 0 0 -186px!important;display:block!important;border:0!important}
+
+/* 플레이어 오버레이 방식: iframe은 자르지 않고 온전히 표시, 커버·제목 영역만 남색으로 가림 */
+.grid[data-catalog="music"] .player{position:relative!important;height:132px!important;overflow:hidden!important;border-radius:16px!important;background:linear-gradient(180deg,#2b3254,#121624)!important}
+.grid[data-catalog="music"] .player iframe{width:100%!important;max-width:100%!important;height:132px!important;margin:0!important;display:block!important;border:0!important}
+.player-mask{position:absolute;pointer-events:none;background:linear-gradient(180deg,#2b3254,#121624);z-index:2}
+.player-mask.mask-cover{left:0;top:0;width:41%;height:100%}
+.player-mask.mask-title{left:41%;top:0;width:59%;height:24%}
+
+/* 위쪽 가로선 제거 (2027-01-02) */
+header,.pagehead,.section,.section-head,.strip,.tile,.post,footer,main,section{border-top:none!important;border-bottom:none!important}
+hr{display:none!important}
+
+/* 음악 카드 상단 테두리 제거 (2027-01-02): 제목과 이미지 사이 가로선 없음, 좌우·하단 라인 유지 */
+.grid[data-catalog="music"] .card{border-top:none!important}
