@@ -213,3 +213,96 @@ img{border:none!important}
 .grid[data-catalog="music"] .meta{text-align:left;color:#7a7a7a;margin:0 0 20px!important}
 .grid[data-catalog="music"] .player{width:100%;margin-top:auto!important;border-radius:18px!important}
 @media(max-width:620px){.grid[data-catalog="music"]{gap:16px!important}.grid[data-catalog="music"] .card-body{padding:20px!important}}
+
+/* 2027-01-02 Yoon: 전체 심플하게 다시 — 화이트, 트인 배치, 장식·그라데이션·라인 최소화 */
+:root{--bg:#fff;--panel:#fff;--light:#111;--muted:#777;--accent:#111;--line:#e7e7e7;--soft:#444;--grad:none;color-scheme:light}
+html,body{background:#fff!important;color:#111!important}
+body{font-size:16px;line-height:1.7;letter-spacing:-.01em}
+.wrap{width:min(1280px,100% - 48px)}
+header{background:rgba(255,255,255,.92)!important;border:none!important;backdrop-filter:blur(10px)}
+.nav{min-height:68px}
+.logo,.logo em{color:#111!important;background:none!important;-webkit-text-fill-color:#111;font-weight:800}
+#navlinks a{color:#555!important;background:none!important;-webkit-text-fill-color:#555;font-weight:500}
+#navlinks a:hover{color:#111!important;-webkit-text-fill-color:#111}
+#navlinks a[aria-current="page"]{color:#111!important;-webkit-text-fill-color:#111;font-weight:700}
+.preferences a{border:1px solid #e7e7e7!important;background:#fff!important;color:#777!important;-webkit-text-fill-color:#777;border-radius:0!important}
+.preferences a[aria-current="true"]{border-color:#111!important;color:#111!important;-webkit-text-fill-color:#111;font-weight:700;background:#fff!important}
+.menu-toggle{border:1px solid #e7e7e7!important;background:#fff!important;color:#111!important;border-radius:0!important}
+#navlinks.open{background:#fff!important;border:1px solid #e7e7e7!important;box-shadow:none!important}
+#navlinks.open a{color:#111!important;-webkit-text-fill-color:#111}
+.eyebrow,.tile span,.tile b,.tile .number{color:#999!important;background:none!important;-webkit-text-fill-color:#999;font-weight:600;letter-spacing:.14em}
+h1,h2,h3{color:#111!important;background:none!important;-webkit-text-fill-color:#111}
+h1 span,h2 span{color:#999!important;background:none!important;-webkit-text-fill-color:#999}
+.hero{padding:72px 0 56px;gap:48px}
+.hero h1{font-size:clamp(3.6rem,8vw,7.5rem);line-height:.98;letter-spacing:-.04em;margin:18px 0 28px}
+.pagehead{padding:56px 0 8px;border:none!important}
+.pagehead h1{font-size:clamp(2.8rem,7vw,5.6rem);line-height:1;letter-spacing:-.04em}
+.lead{color:#666!important;font-size:1.05rem;max-width:34em}
+.hero-visual{gap:8px}
+.hero-visual img{border:none!important;outline:none!important;box-shadow:none!important;border-radius:0!important}
+.stamp{display:none!important}
+.btn{background:#111!important;color:#fff!important;border:1px solid #111!important;border-radius:0!important;font-weight:600;box-shadow:none!important}
+.btn.secondary{background:#fff!important;color:#111!important;border-color:#ddd!important}
+.btn:hover{filter:none;opacity:.85}
+.link{color:#111!important;font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#ccc}
+a[href*="youtube.com"],a[href*="suno.com"],a[href*="github.com"]{color:#111!important}
+.strip{border:none!important;padding:8px 0;color:#999}
+.strip strong{color:#111}
+.section{border:none!important;padding:56px 0 8px}
+.section-head{margin-bottom:28px}
+.section-head h2{font-size:clamp(1.7rem,3vw,2.4rem);letter-spacing:-.03em}
+.section-head p{color:#888}
+.tiles{gap:32px 24px}
+.tile{border:none!important;border-top:1px solid #eee!important;background:#fff!important;border-radius:0!important;padding:22px 0 44px!important;min-height:150px;box-shadow:none!important}
+.tile:hover{transform:none!important}
+.tile h3{font-size:1.35rem;margin:8px 0 6px}
+.tile p{color:#888}
+.tile b{font-size:22px;font-weight:300!important;bottom:14px}
+.grid{gap:36px 24px!important}
+.card{border:none!important;background:#fff!important;border-radius:0!important;box-shadow:none!important;transform:none!important}
+.card:hover{transform:none!important;box-shadow:none!important}
+.cover{border:none!important;outline:none!important;background:#f7f7f7!important}
+.cover img,.card img{border:none!important;outline:none!important;box-shadow:none!important;transform:none!important}
+.cover:hover img{transform:none!important}
+.cover .play{background:#111!important;color:#fff!important;box-shadow:none!important}
+.card-body,.card .body{background:#fff!important;padding:16px 0 0!important}
+.card h3{font-size:1.05rem;font-weight:700}
+.meta{color:#999!important}
+.actions{gap:8px}
+.iconbtn{border:1px solid #e7e7e7!important;background:#fff!important;color:#555!important;border-radius:0!important}
+.iconbtn[aria-pressed=true]{color:#111!important;border-color:#111!important}
+.subtle{color:#aaa!important}
+.toolsbar{gap:8px;margin:20px 0 28px}
+.search{border:none!important;border-bottom:1px solid #ddd!important;border-radius:0!important;background:#fff!important;color:#111!important;padding:10px 2px}
+.filter{border:1px solid #e7e7e7!important;background:#fff!important;color:#777!important;border-radius:0!important}
+.filter.active,.filter[aria-pressed=true]{background:#111!important;color:#fff!important;border-color:#111!important}
+.note,.empty{border:none!important;background:#fff!important;color:#888!important;border-radius:0!important;padding:16px 0}
+.feature,.dark-feature{border:none!important;background:#fff!important;color:#111!important;border-radius:0!important;padding:8px 0!important;min-height:0}
+.feature p,.dark-feature p{color:#888!important}
+.feature .eyebrow,.dark-feature .eyebrow{color:#999!important}
+.split{gap:40px}
+.board{gap:0}
+.post{border:none!important;border-bottom:1px solid #eee!important;background:#fff!important;border-radius:0!important;padding:18px 0}
+.post p{color:#888}
+.post .go{color:#111}
+[data-community] .row{border:none!important;border-bottom:1px solid #eee!important}
+.tag{border:1px solid #e7e7e7;color:#999;border-radius:0}
+.listnote p,.listnote li{color:#555}
+input,textarea,select{border:1px solid #e7e7e7!important;border-radius:0!important;background:#fff!important;color:#111!important}
+footer{border-top:1px solid #eee!important;margin-top:80px;padding:36px 0 28px;color:#999}
+footer .logo,footer .logo em{color:#999!important;-webkit-text-fill-color:#999}
+footer nav a{color:#777!important}
+.toast{background:#111!important;color:#fff!important;border-radius:0!important;box-shadow:none!important}
+/* 음악 카드만 외곽 라인 유지, 사진 테두리 없음, 플레이어 그대로 */
+.grid[data-catalog="music"]{gap:24px!important}
+.grid[data-catalog="music"] .card{border:1px solid #e3e0d8!important;background:#fff!important}
+.grid[data-catalog="music"] .cover{border:none!important;outline:none!important;margin:0!important;padding:0!important}
+.grid[data-catalog="music"] .cover img{border:none!important;outline:none!important;margin:0!important;padding:0!important}
+.grid[data-catalog="music"] .card-body{padding:22px 24px 24px!important}
+.grid[data-catalog="music"] .player{border-radius:16px!important;overflow:hidden}
+@media(max-width:850px){.wrap{width:calc(100% - 36px)}.hero{padding:44px 0 36px;gap:32px}.section{padding:44px 0 8px}.grid{gap:28px 16px!important}}
+@media(max-width:620px){.grid[data-catalog="music"] .card-body{padding:20px!important}}
+
+/* 재생 중 Suno 임베드 커버·제목 크롭: 오른쪽 컨트롤만 바 전체에 표시 */
+.grid[data-catalog="music"] .player{position:relative!important;height:132px!important;overflow:hidden!important}
+.grid[data-catalog="music"] .player iframe{width:200%!important;max-width:none!important;height:218px!important;margin:-86px 0 0 -100%!important;display:block!important;border:0!important}
