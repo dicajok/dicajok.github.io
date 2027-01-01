@@ -39,4 +39,13 @@ document.addEventListener('click',e=>{const img=e.target.closest('#gallery img')
 /* white-background image detection: thin outline only when edges are near-white */
 (()=>{const check=img=>{if(img.dataset.whiteChecked)return;img.dataset.whiteChecked=1;const im=new Image();im.crossOrigin='anonymous';im.onload=()=>{try{const c=document.createElement('canvas');c.width=c.height=32;const x=c.getContext('2d');x.drawImage(im,0,0,32,32);const d=x.getImageData(0,0,32,32).data;let white=0,total=0;for(let row=0;row<32;row++)for(let col=0;col<32;col++){if(row>1&&row<30&&col>1&&col<30)continue;const i=(row*32+col)*4;total++;if(d[i]>242&&d[i+1]>242&&d[i+2]>242)white++}if(white/total>0.85){const cover=img.closest('.cover');if(cover)cover.classList.remove('white-bg');else img.classList.remove('white-bg')}}catch(e){}};im.src=img.src};const scan=()=>document.querySelectorAll('.cover img,.hero-visual img').forEach(check);new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});scan()})();
 
-window.addEventListener('blur',()=>{const a=document.activeElement;if(a&&a.tagName==='IFRAME'&&a.closest('.player')){document.querySelectorAll('.player iframe').forEach(f=>{if(f!==a&&f.src){const src=f.src;f.removeAttribute('src');requestAnimationFrame(()=>{f.src=src})}})}});
+/* 다른 곡 재생 시 앞 곡 정지: iframe 클릭은 부모로 전파되지 않으므로
+   마우스 위치 추적 + window blur + activeElement 폴링을 함께 사용 */
+(()=>{let hovered=null,lastActive=null;
+const stopOthers=active=>{document.querySelectorAll('.player iframe').forEach(f=>{if(f!==active&&f.getAttribute('src')){const src=f.dataset.src||f.src;f.removeAttribute('src');setTimeout(()=>{if(!f.getAttribute('src'))f.src=src},50)}})};
+const activate=f=>{if(f&&f!==lastActive){lastActive=f;stopOthers(f)}};
+document.addEventListener('pointerover',e=>{const h=e.target.closest&&e.target.closest('.player');if(h)hovered=h},true);
+document.addEventListener('focusin',e=>{if(e.target.tagName==='IFRAME'&&e.target.closest('.player'))activate(e.target)},true);
+window.addEventListener('blur',()=>{const a=document.activeElement;if(a&&a.tagName==='IFRAME'&&a.closest('.player'))activate(a);else if(hovered){const f=hovered.querySelector('iframe');if(f)activate(f)}});
+setInterval(()=>{const a=document.activeElement;if(a&&a.tagName==='IFRAME'&&a.closest('.player'))activate(a)},300);
+})();

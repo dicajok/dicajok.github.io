@@ -320,3 +320,7 @@ hr{display:none!important}
 
 /* 음악 카드 상단 테두리 제거 (2027-01-02): 제목과 이미지 사이 가로선 없음, 좌우·하단 라인 유지 */
 .grid[data-catalog="music"] .card{border-top:none!important}
+
+/* 마스크 미세 조정 (2027-01-02): 재생 버튼 왼쪽 끝 안 잘리게, 제목 비침 방지 */
+.player-mask.mask-cover{width:39%!important}
+.player-mask.mask-title{left:39%!important;width:61%!important;height:31%!important}
