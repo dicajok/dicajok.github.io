@@ -202,3 +202,14 @@ img{border:none!important}
 .card>.cover img,.card .cover img,.cover.white-bg img{margin:0!important;padding:0!important;border:0!important;outline:0!important;box-shadow:none!important;width:100%!important;height:100%!important;display:block!important;vertical-align:top!important}
 .cover.white-bg,.card.white-bg{outline:none!important;border:0!important}
 .card.white-bg{border:1px solid #d8d2c4!important}
+
+/* 2027-01-02 Yoon screenshot clean music card final */
+.grid[data-catalog="music"]{gap:24px!important;align-items:stretch}
+.grid[data-catalog="music"] .card{height:100%;border:1px solid #d8d2c4!important;background:#fff!important;box-shadow:none!important;transform:none!important}
+.grid[data-catalog="music"] .card:hover{transform:none!important;box-shadow:none!important;border-color:#d8d2c4!important}
+.grid[data-catalog="music"] .cover:hover img{transform:none!important}
+.grid[data-catalog="music"] .card-body{flex:1;display:flex;flex-direction:column;padding:24px 26px 26px!important;text-align:left}
+.grid[data-catalog="music"] .card h3{text-align:left;font-weight:800}
+.grid[data-catalog="music"] .meta{text-align:left;color:#7a7a7a;margin:0 0 20px!important}
+.grid[data-catalog="music"] .player{width:100%;margin-top:auto!important;border-radius:18px!important}
+@media(max-width:620px){.grid[data-catalog="music"]{gap:16px!important}.grid[data-catalog="music"] .card-body{padding:20px!important}}
