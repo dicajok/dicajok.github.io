@@ -324,3 +324,7 @@ hr{display:none!important}
 /* 마스크 미세 조정 (2027-01-02): 재생 버튼 왼쪽 끝 안 잘리게, 제목 비침 방지 */
 .player-mask.mask-cover{width:39%!important}
 .player-mask.mask-title{left:39%!important;width:61%!important;height:31%!important}
+
+/* 마스크 재조정 (2027-01-02): 재생 버튼 온전히 보이게 커버 마스크 축소, 제목 비침 방지 위해 제목 마스크 확대 */
+.player-mask.mask-cover{width:30%!important}
+.player-mask.mask-title{left:30%!important;width:70%!important;height:38%!important}
