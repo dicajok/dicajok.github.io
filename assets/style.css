@@ -310,9 +310,6 @@ footer nav a{color:#777!important}
 /* 플레이어 오버레이 방식: iframe은 자르지 않고 온전히 표시, 커버·제목 영역만 남색으로 가림 */
 .grid[data-catalog="music"] .player{position:relative!important;height:132px!important;overflow:hidden!important;border-radius:16px!important;background:linear-gradient(180deg,#2b3254,#121624)!important}
 .grid[data-catalog="music"] .player iframe{width:100%!important;max-width:100%!important;height:132px!important;margin:0!important;display:block!important;border:0!important}
-.player-mask{position:absolute;pointer-events:none;background:linear-gradient(180deg,#2b3254,#121624);z-index:2}
-.player-mask.mask-cover{left:0;top:0;width:41%;height:100%}
-.player-mask.mask-title{left:41%;top:0;width:59%;height:24%}
 
 /* 위쪽 가로선 제거 (2027-01-02) */
 header,.pagehead,.section,.section-head,.strip,.tile,.post,footer,main,section{border-top:none!important;border-bottom:none!important}
@@ -322,9 +319,9 @@ hr{display:none!important}
 .grid[data-catalog="music"] .card{border-top:none!important}
 
 /* 마스크 미세 조정 (2027-01-02): 재생 버튼 왼쪽 끝 안 잘리게, 제목 비침 방지 */
-.player-mask.mask-cover{width:39%!important}
-.player-mask.mask-title{left:39%!important;width:61%!important;height:31%!important}
-
 /* 마스크 재조정 (2027-01-02): 재생 버튼 온전히 보이게 커버 마스크 축소, 제목 비침 방지 위해 제목 마스크 확대 */
-.player-mask.mask-cover{width:30%!important}
-.player-mask.mask-title{left:30%!important;width:70%!important;height:38%!important}
+
+/* 플레이어 마스크 최종 (2027-01-02): 규칙 단일화·고특이도. 커버 26%로 재생 버튼 온전히 노출, 제목 42%로 비침 방지. 진행 바·시간·SUNO는 그 아래라 노출 */
+.grid[data-catalog="music"] .player .player-mask{position:absolute!important;pointer-events:none!important;background:linear-gradient(180deg,#2b3254,#121624)!important;z-index:2!important}
+.grid[data-catalog="music"] .player .player-mask.mask-cover{left:0!important;top:0!important;width:26%!important;height:100%!important}
+.grid[data-catalog="music"] .player .player-mask.mask-title{left:26%!important;top:0!important;width:74%!important;height:42%!important}
