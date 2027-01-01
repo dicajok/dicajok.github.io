@@ -305,4 +305,4 @@ footer nav a{color:#777!important}
 
 /* 재생 중 Suno 임베드 커버·제목 크롭: 오른쪽 컨트롤만 바 전체에 표시 */
 .grid[data-catalog="music"] .player{position:relative!important;height:132px!important;overflow:hidden!important}
-.grid[data-catalog="music"] .player iframe{width:200%!important;max-width:none!important;height:218px!important;margin:-86px 0 0 -100%!important;display:block!important;border:0!important}
+.grid[data-catalog="music"] .player iframe{width:calc(100% + 186px)!important;max-width:none!important;height:218px!important;margin:-86px 0 0 -186px!important;display:block!important;border:0!important}
