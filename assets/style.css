@@ -431,3 +431,12 @@ a,.link{text-decoration:none!important;border-bottom:none!important}
 @media(max-width:620px){.tile,.post{padding:20px!important}.tile h3,.post h3{font-size:1.2rem!important}}
 .tile{position:relative!important}
 .tile b{position:absolute!important;right:24px!important;bottom:20px!important;left:auto!important}
+
+/* 모바일 음악 카드 (2027-01-02 Yoon): 플레이 버튼 노출, 카드 상단 라인 복원 */
+@media(max-width:620px){
+.grid[data-catalog="music"] .card{border-top:1px solid #e3e0d8!important}
+.grid[data-catalog="music"] .player{height:140px!important}
+.grid[data-catalog="music"] .player iframe{transform:translate(-38%,-48%) scale(1.25)!important}
+.grid[data-catalog="music"] .player .player-mask.mask-cover{width:8%!important}
+.grid[data-catalog="music"] .player .player-mask.mask-title{left:8%!important;width:92%!important;height:14%!important}
+}
