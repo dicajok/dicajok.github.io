@@ -354,3 +354,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline-color:#FF7913!i
 .grid[data-catalog="music"] .player .player-mask{pointer-events:auto!important}
 .grid[data-catalog="music"] .player .player-mask.mask-title{height:34%!important}
 .grid[data-catalog="music"] .player .player-mask.mask-suno{right:0!important;bottom:0!important;width:96px!important;height:40px!important;background:transparent!important}
+
+/* 음악 카드 상단 라인 최종 제거 (2027-01-02 Yoon): 제목 아래 U 밑 라인 없음, 좌우·하단 외곽만 유지 */
+.grid[data-catalog="music"] .card{border-top:none!important;border-left:1px solid #e3e0d8!important;border-right:1px solid #e3e0d8!important;border-bottom:1px solid #e3e0d8!important}
+.grid[data-catalog="music"] .cover,.grid[data-catalog="music"] .cover img{border:none!important;outline:none!important}
