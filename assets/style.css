@@ -366,3 +366,8 @@ a,.link{text-decoration:none!important;border-bottom:none!important}
 /* COMMUNITY 상자 안 왼쪽 여백 (2027-01-02 Yoon): 글씨·버튼이 테두리에 붙지 않게 */
 .split .feature,.split .dark-feature{padding:28px 32px!important}
 @media(max-width:620px){.split .feature,.split .dark-feature{padding:24px 22px!important}}
+
+/* 음악 제목-카드 간격 (2027-01-02 Yoon): 카드 상단 라인 확실히 제거, 제목과 사진+플레이어 박스 사이 넉넉히 띄움 */
+.grid[data-catalog="music"]{margin-top:56px!important}
+.grid[data-catalog="music"] .card,.grid[data-catalog="music"] .cover,.grid[data-catalog="music"] .cover img{border-top:none!important;box-shadow:none!important;outline:none!important}
+@media(max-width:620px){.grid[data-catalog="music"]{margin-top:40px!important}}
