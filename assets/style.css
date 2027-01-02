@@ -469,3 +469,9 @@ header{background:rgba(255,255,255,.5)!important}
 .cp-bar::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#f4f1ea;border:0}
 @media(max-width:620px){.grid[data-catalog="music"] .player.custom-player{height:96px!important;padding:0 16px!important;gap:10px!important}.cp-btn{width:60px;height:60px}}
 .visitor-count{margin-top:18px;font-size:.82rem;color:#999;letter-spacing:.02em}
+
+/* 흰색 배경 카드 이미지만 라인 표시 (2027-01-02 Yoon) */
+.grid .card{border:1px solid transparent!important}
+.grid .card:hover{border-color:transparent!important}
+.grid .card.white-bg,.grid .card.white-bg:hover{border-color:#e3e0d8!important}
+.grid .card .cover,.grid .card.white-bg .cover{border:0!important;outline:0!important;box-shadow:none!important}
