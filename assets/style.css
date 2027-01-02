@@ -379,3 +379,4 @@ a,.link{text-decoration:none!important;border-bottom:none!important}
 .grid[data-catalog="music"] .player .player-mask.mask-suno{background:transparent!important;z-index:3!important}
 .grid[data-catalog="music"] .player .player-mask.mask-cover{width:36%!important}
 .grid[data-catalog="music"] .player .player-mask.mask-title{left:36%!important;width:64%!important;height:41%!important}
+.grid[data-catalog="music"] .player iframe{margin-left:-48px!important;width:calc(100% + 48px)!important}
