@@ -454,8 +454,3 @@ a,.link{text-decoration:none!important;border-bottom:none!important}
 .grid[data-catalog="music"] .player{height:132px!important}
 .grid[data-catalog="music"] .player iframe{transform:translate(-52%,-52%) scale(1.4)!important}
 @media(max-width:620px){.grid[data-catalog="music"] .player{height:140px!important}.grid[data-catalog="music"] .player iframe{transform:translate(-38%,-48%) scale(1.25)!important}}
-.grid[data-catalog="music"] .player{height:152px!important;border-radius:0!important}
-.grid[data-catalog="music"] .player iframe{height:152px!important;margin-left:-24px!important;width:calc(100% + 24px)!important;transform:none!important}
-.grid[data-catalog="music"] .player .player-mask.mask-cover{left:0!important;width:34%!important;height:100%!important}
-.grid[data-catalog="music"] .player .player-mask.mask-title{left:34%!important;width:66%!important;height:41%!important}
-@media(max-width:620px){.grid[data-catalog="music"] .player{height:152px!important}.grid[data-catalog="music"] .player iframe{transform:none!important;margin-left:-24px!important;width:calc(100% + 24px)!important}}
