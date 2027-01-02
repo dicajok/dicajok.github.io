@@ -429,3 +429,5 @@ a,.link{text-decoration:none!important;border-bottom:none!important}
 .post p{font-size:1rem!important;color:#777!important;margin:0!important;line-height:1.55}
 .post .go{color:#FF7913!important;white-space:nowrap}
 @media(max-width:620px){.tile,.post{padding:20px!important}.tile h3,.post h3{font-size:1.2rem!important}}
+.tile{position:relative!important}
+.tile b{position:absolute!important;right:24px!important;bottom:20px!important;left:auto!important}
