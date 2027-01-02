@@ -458,3 +458,13 @@ a,.link{text-decoration:none!important;border-bottom:none!important}
 @media(max-width:620px){.grid[data-catalog="music"] .player{height:140px!important}.grid[data-catalog="music"] .player iframe{transform:translate(-38%,-45%) scale(1.25)!important}.grid[data-catalog="music"] .player .player-mask.mask-cover{width:8%!important}.grid[data-catalog="music"] .player .player-mask.mask-title{left:8%!important;width:92%!important;height:14%!important}}
 header{background:rgba(255,255,255,.5)!important}
 @media(max-width:620px){.grid[data-catalog="music"] .player iframe{transform:translate(-30%,-45%) scale(1.25)!important}}
+
+/* 직접 만든 음악 플레이어 (2027-01-02 Yoon 선택) */
+.grid[data-catalog="music"] .player.custom-player{display:flex!important;align-items:center!important;justify-content:center!important;gap:14px!important;height:96px!important;padding:0 20px!important;box-sizing:border-box!important;background:linear-gradient(180deg,#232a47 0%,#171d31 55%,#111625 100%)!important;border-radius:0!important;overflow:hidden!important}
+.cp-btn{flex:0 0 auto;width:64px;height:64px;border:0;border-radius:50%;background:#f4f1ea;color:#141414;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.cp-btn:hover{background:#fff}
+.cp-time{flex:0 0 auto;color:#e8e6df;font-size:15px;font-variant-numeric:tabular-nums;min-width:38px;text-align:center}
+.cp-bar{flex:1 1 auto;min-width:40px;-webkit-appearance:none;appearance:none;height:5px;border-radius:3px;background:linear-gradient(90deg,#f4f1ea var(--p,0%),rgba(255,255,255,.35) var(--p,0%));cursor:pointer}
+.cp-bar::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;border-radius:50%;background:#f4f1ea;border:0}
+.cp-bar::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#f4f1ea;border:0}
+@media(max-width:620px){.grid[data-catalog="music"] .player.custom-player{height:96px!important;padding:0 16px!important;gap:10px!important}.cp-btn{width:60px;height:60px}}
