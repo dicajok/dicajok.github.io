@@ -347,3 +347,10 @@ a:hover,#navlinks a:hover{color:#FF7913!important;-webkit-text-fill-color:#FF791
 .post .go{color:#FF7913!important}
 button:focus-visible,a:focus-visible,input:focus-visible{outline-color:#FF7913!important}
 .toast{background:#FF7913!important;color:#fff!important}
+
+/* 플레이어 버튼 안 잘리게·외부 링크 차단 (2027-01-02 Yoon) */
+.grid[data-catalog="music"] .player{height:152px!important}
+.grid[data-catalog="music"] .player iframe{height:152px!important}
+.grid[data-catalog="music"] .player .player-mask{pointer-events:auto!important}
+.grid[data-catalog="music"] .player .player-mask.mask-title{height:34%!important}
+.grid[data-catalog="music"] .player .player-mask.mask-suno{right:0!important;bottom:0!important;width:96px!important;height:40px!important;background:transparent!important}
