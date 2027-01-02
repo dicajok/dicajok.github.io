@@ -371,3 +371,9 @@ a,.link{text-decoration:none!important;border-bottom:none!important}
 .grid[data-catalog="music"]{margin-top:56px!important}
 .grid[data-catalog="music"] .card,.grid[data-catalog="music"] .cover,.grid[data-catalog="music"] .cover img{border-top:none!important;box-shadow:none!important;outline:none!important}
 @media(max-width:620px){.grid[data-catalog="music"]{margin-top:40px!important}}
+
+/* 플레이어 왼쪽 비침 최종 차단 (2027-01-02 Yoon 스크린샷): 커버 조각·제목 점 비침 완전 가림, 버튼은 노출 */
+.grid[data-catalog="music"] .player .player-mask{background:linear-gradient(180deg,#262e4d 0%,#1a2036 55%,#121624 100%)!important;z-index:3!important}
+.grid[data-catalog="music"] .player .player-mask.mask-cover{left:0!important;top:0!important;width:141px!important;height:100%!important}
+.grid[data-catalog="music"] .player .player-mask.mask-title{left:141px!important;top:0!important;width:calc(100% - 141px)!important;height:39%!important}
+.grid[data-catalog="music"] .player .player-mask.mask-suno{background:transparent!important;z-index:3!important}
