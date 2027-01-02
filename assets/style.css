@@ -475,3 +475,4 @@ header{background:rgba(255,255,255,.5)!important}
 .grid .card:hover{border-color:transparent!important}
 .grid .card.white-bg,.grid .card.white-bg:hover{border-color:#e3e0d8!important}
 .grid .card .cover,.grid .card.white-bg .cover{border:0!important;outline:0!important;box-shadow:none!important}
+.grid .card.white-bg .cover{outline:1px solid #e3e0d8!important;outline-offset:-1px!important}
