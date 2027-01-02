@@ -325,3 +325,25 @@ hr{display:none!important}
 .grid[data-catalog="music"] .player .player-mask{position:absolute!important;pointer-events:none!important;background:linear-gradient(180deg,#2b3254,#121624)!important;z-index:2!important}
 .grid[data-catalog="music"] .player .player-mask.mask-cover{left:0!important;top:0!important;width:26%!important;height:100%!important}
 .grid[data-catalog="music"] .player .player-mask.mask-title{left:26%!important;top:0!important;width:74%!important;height:42%!important}
+
+/* 플레이어 트리밍·카드 위 라인 복원 (2027-01-02 Yoon 스크린샷) */
+.grid[data-catalog="music"] .card{border-top:1px solid #e3e0d8!important}
+.grid[data-catalog="music"] .player .player-mask{background:#20263f!important}
+.grid[data-catalog="music"] .player .player-mask.mask-cover{width:29.5%!important}
+.grid[data-catalog="music"] .player .player-mask.mask-title{left:29.5%!important;width:70.5%!important;height:44%!important}
+
+/* 포인트 칼라 PANTONE 17-1350 TPX Orange Popsicle #FF7913 (2027-01-02) */
+:root{--accent:#FF7913!important}
+a:hover,#navlinks a:hover{color:#FF7913!important;-webkit-text-fill-color:#FF7913}
+#navlinks a[aria-current="page"]{color:#FF7913!important;-webkit-text-fill-color:#FF7913}
+.preferences a:hover{color:#FF7913!important;-webkit-text-fill-color:#FF7913}
+.preferences a[aria-current="true"]{border-color:#FF7913!important;color:#FF7913!important;-webkit-text-fill-color:#FF7913}
+.filter.active,.filter[aria-pressed=true]{background:#FF7913!important;border-color:#FF7913!important;color:#fff!important}
+.btn:not(.secondary){background:#FF7913!important;border-color:#FF7913!important;color:#fff!important}
+.link{text-decoration-color:#FF7913!important}
+.link:hover{color:#FF7913!important}
+.eyebrow,.tile .number,.tile b{color:#FF7913!important;-webkit-text-fill-color:#FF7913}
+.iconbtn:hover,.iconbtn[aria-pressed=true]{border-color:#FF7913!important;color:#FF7913!important}
+.post .go{color:#FF7913!important}
+button:focus-visible,a:focus-visible,input:focus-visible{outline-color:#FF7913!important}
+.toast{background:#FF7913!important;color:#fff!important}
